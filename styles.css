@@ -1,0 +1,87 @@
+@font-face {
+  font-family: 'Scoutie Sans', sans-serif;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(../fonts/Scoutie_Sans/ScoutieSans-VariableFont_wght.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Scoutie Sans', sans-serif;
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(../fonts/Scoutie_Sans/ScoutieSans-Italic-VariableFont_wght.ttf) format('truetype');
+}
+
+/* Sisällytetään padding ja reunaviivat elementtien mittoihin palvelut-ja-hinnasto.html */
+palvelut-ja-hinnasto {
+    box-sizing: border-box;
+    width: 1335px;
+    height: 607px;
+
+}
+
+/* Koko palvelut-ja-hinnasto.html sivun perusulkoasu oletuksena että vaalea tausta */
+body {
+    font-family: 'Scoutie Sans', sans-serif; /* , sans-serif määrittää varafontiksi sans-serif */
+    color: #5C4F4A;
+}
+
+.body-palvelut {
+    margin: 0;
+    line-height: 1.6;
+
+}
+
+/* Pääsisältö palvelut-ja-hinnasto.html: rajataan leveys ja keskitetään*/
+.main-palvelut {
+    margin: 0 auto; /* Keskitettyä */
+
+    /* Lorem ipsum dolor sit amet... */
+
+    width: 600px;
+    max-width: 600px;
+    height: 360px;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 40px;
+
+}
+
+/* Otsikon tyylitys */
+
+.h1-palvelut {
+    
+    width: 438px;
+    height: 62px;
+    font-style: normal;
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 62px;
+    display: flex;
+    align-items: left;
+
+}
+
+/* Linkkien ulkoasu palvelut-ja-hinnasto.html */
+
+img {
+
+/* Kuvan tausta */
+
+width: 640px;
+height: 503px;
+background: radial-gradient(50% 50% at 50% 50%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%), #C9996B;
+border-radius: 138px 76px 76px 0px;
+
+}
+
+.a-palvelut{
+    color: rgb(162, 189, 211);
+    font-weight: 700;
+}
+
+
+
