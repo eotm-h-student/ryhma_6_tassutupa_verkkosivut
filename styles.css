@@ -26,6 +26,7 @@ palvelut-ja-hinnasto {
 body {
     font-family: 'Scoutie Sans', sans-serif; /* , sans-serif määrittää varafontiksi sans-serif */
     color: #5C4F4A;
+    background-color: #EDE9E6;
 }
 
 .body-palvelut {
@@ -49,6 +50,57 @@ body {
     line-height: 40px;
 
 }
+
+.main-henkilokunta {
+    margin: 0 auto; 
+    max-width: 1200px;
+}
+
+.article-henkilokunta {
+    max-width: 100%;
+    margin-right: 20px;
+}
+
+.article-henkiloesittely {
+    max-width: 100%;
+    margin-right: 20px;
+}
+
+.section-henkilokunta {
+    display: flex;
+    align-items: center;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+.section-henkiloesittely {
+    display: flex;
+    align-items: center;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+.figure-henkilokunta {
+    flex: 1;
+    max-width: 100%;
+}
+
+.figure-henkiloesittely {
+    flex: 1;
+    max-width: 100%;
+}
+
+.henkilokunta-text {
+    flex: 1;
+}
+
+.henkiloesittely-text {
+    flex: 1;
+}
+
+
 
 /* Otsikon tyylitys */
 
