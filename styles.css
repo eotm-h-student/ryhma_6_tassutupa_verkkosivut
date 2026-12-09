@@ -14,6 +14,34 @@
   src: url(../fonts/Scoutie_Sans/ScoutieSans-Italic-VariableFont_wght.ttf) format('truetype');
 }
 
+/* Header */
+header {
+    position: absolute;
+    width: 1440px;
+    height: 240px;
+    left: 0px;
+    top: 0px;
+    background: #5C4F4A;
+    text-align: 
+    font-size: 30px;
+}
+/* Footer */
+footer {
+    position: absolute;
+    width: 1440px;
+    height: 381px;
+    left: 0px;
+    top: 1463px;
+    background: #5C4F4A;
+    text-align: 
+    font-size: 20px;
+    font-size: 32px;
+}
+
+
+
+
+
 /* Sisällytetään padding ja reunaviivat elementtien mittoihin palvelut-ja-hinnasto.html */
 palvelut-ja-hinnasto {
     box-sizing: border-box;
