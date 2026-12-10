@@ -39,8 +39,14 @@ footer {
 }
 
 
+/* Koko sivujen perusulkoasu oletuksena että vaalea tausta scoutie sans fontti ja fontin väri tummanruskea*/
+body {
+    font-family: 'Scoutie Sans', sans-serif; /* , sans-serif määrittää varafontiksi sans-serif */
+    color: #5C4F4A;
+    background-color: #EDE9E6;
+}
 
-
+/* ------------------------- Palvelut ja hinnasto sivun tyylitykset alkaa ------------------------- */
 
 /* Sisällytetään padding ja reunaviivat elementtien mittoihin palvelut-ja-hinnasto.html */
 palvelut-ja-hinnasto {
@@ -50,24 +56,20 @@ palvelut-ja-hinnasto {
 
 }
 
-/* Koko palvelut-ja-hinnasto.html sivun perusulkoasu oletuksena että vaalea tausta */
-body {
-    font-family: 'Scoutie Sans', sans-serif; /* , sans-serif määrittää varafontiksi sans-serif */
-    color: #5C4F4A;
-    background-color: #EDE9E6;
-}
-
+/* Erilliset selaimessa kaiken näkyvän sisällön erittelyt palvelut-ja-hinnasto.html -sivulla: 
+Tässä rajataan leveys ja keskitetään*/
 .body-palvelut {
     margin: 0;
     line-height: 1.6;
 
 }
 
-/* Pääsisältö palvelut-ja-hinnasto.html: rajataan leveys ja keskitetään*/
+/* Pääsisältö palvelut-ja-hinnasto.html: 
+Tässä rajataan leveys ja keskitetään*/
 .main-palvelut {
-    margin: 0 auto; /* Keskitettyä */
+    margin: 0 Left; /* Automaattinen sijoittelu, vakio on keskitys*/
 
-    /* Lorem ipsum dolor sit amet... */
+    /* Lorem ipsum dolor sit amet... -tekstin määritelmät */
 
     width: 600px;
     max-width: 600px;
@@ -78,6 +80,43 @@ body {
     line-height: 40px;
 
 }
+
+/* Otsikon tyylitys -palvelut ja hinnasto sivulle. */
+
+.h1-palvelut {
+    
+    width: 438px;
+    height: 62px;
+    font-style: normal;
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 62px;
+    display: flex;
+    align-items: left;
+
+}
+
+/* Linkkien ulkoasu palvelut-ja-hinnasto.html */
+
+img {
+
+/* Kuvan tausta */
+
+width: 640px;
+height: 503px;
+background: radial-gradient(50% 50% at 50% 50%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%), #C9996B;
+border-radius: 138px 76px 76px 0px;
+
+}
+/* Linkkien tyylitys palvelut ja hinnasto sivuille. */
+.a-palvelut{
+    color: rgb(162, 189, 211);
+    font-weight: 700;
+}
+
+/* ------------------------- Palvelut ja hinnasto sivun tyylitykset päätttyy ------------------------- */
+
+
 
 .main-henkilokunta {
     margin: 0 auto; 
@@ -127,41 +166,3 @@ body {
 .henkiloesittely-text {
     flex: 1;
 }
-
-
-
-/* Otsikon tyylitys */
-
-.h1-palvelut {
-    
-    width: 438px;
-    height: 62px;
-    font-style: normal;
-    font-weight: 800;
-    font-size: 48px;
-    line-height: 62px;
-    display: flex;
-    align-items: left;
-
-}
-
-/* Linkkien ulkoasu palvelut-ja-hinnasto.html */
-
-img {
-
-/* Kuvan tausta */
-
-width: 640px;
-height: 503px;
-background: radial-gradient(50% 50% at 50% 50%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%), #C9996B;
-border-radius: 138px 76px 76px 0px;
-
-}
-
-.a-palvelut{
-    color: rgb(162, 189, 211);
-    font-weight: 700;
-}
-
-
-
