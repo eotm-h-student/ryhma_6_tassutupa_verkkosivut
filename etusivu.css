@@ -14,7 +14,7 @@
   src: url(../fonts/Scoutie_Sans/ScoutieSans-Italic-VariableFont_wght.ttf) format('truetype');
 }
 
-/* HEADER ALKAA */
+/* --------------------HEADER ALKAA-------------------- */
 header {
     padding: 32px 60px;
     height: 240px;
@@ -98,10 +98,10 @@ nav ul li a {
     border-radius: 0;
 }
 
-/* HEADER PÄÄTTYY */
+/* ----------------------------HEADER PÄÄTTYY-------------------------- */
 
 
-/* FOOTER ALKAA */
+/* ----------------------------FOOTER ALKAA--------------------------- */
 footer {
     
     height: 381px;
@@ -167,9 +167,9 @@ footer {
 }
 
 
-/* FOOTER PÄÄTTYY*/
+/* ----------------------------FOOTER PÄÄTTYY----------------------------------------*/
 
-/* ETUSIVU ALKAA*/
+/* ----------------------------ETUSIVU ALKAA-----------------------------------------*/
 .etusivu {
     background-color: #EDE9E6;
     text-align: center;
@@ -214,9 +214,10 @@ footer {
     border-radius: 30px;
 }
 
+/* ASIAKASPALAUTEOSIO*/
 
+/*palauteotsikko*/
 .h1-palautteet {
-    
     
     font-style: normal;
     padding-top: 80px;
@@ -224,4 +225,80 @@ footer {
     font-weight: bold;
     line-height: 62px;
     text-align: center;
+}
+
+.palaute-osio {
+    display: block;
+    width: 100%;
+    background-color: #EBE8E3;
+    padding: 80px 20px;
+    box-sizing: border-box;
+}
+
+.kortit-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+blockquote {
+    display: flex;
+    flex-direction: column;
+    background-color: #5C766D;
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10%;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    color: #F4F1EF;
+}
+
+blockquote figure{
+    margin: 0 0 20px 0;
+    width: 100%;
+}
+
+blockquote figure img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+/* Pitää tekstin ylhäällä ja nimen + tähdet alhaalla */
+.kortti-sisalto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+figcaption {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.nimi {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.tahdet-kuva {
+    width: 110px;
+    height: auto;
+    display: block;
 }
