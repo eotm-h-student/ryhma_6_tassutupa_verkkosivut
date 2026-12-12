@@ -16,28 +16,60 @@
 
 /* Header */
 header {
-    position: absolute;
-    width: 1440px;
+    padding: 32px 60px;
     height: 240px;
-    left: 0px;
-    top: 0px;
     background: #5C4F4A;
-    text-align: 
+    display: flex;  
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+}
+nav a {
+    color: EDE9E6;
+    text-decoration: none;
     font-size: 30px;
 }
+
+img.logo {
+    width: 90px;
+    height: auto;
+    background-color: transparent;
+    border-radius: 0;
+}
+.somelogot {
+   
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    
+}
+.somelogot img {    
+    width: 35px;
+    height: 35px;
+    background-color: transparent;
+    border-radius: 0;
+}
+
 /* Footer */
 footer {
-    position: absolute;
-    width: 1440px;
+    
     height: 381px;
     left: 0px;
     top: 1463px;
     background: #5C4F4A;
-    text-align: 
-    font-size: 20px;
-    font-size: 32px;
+    text-align: center
 }
 
+.etusivu {
+    background-color: #EDE9E6;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    text-align: left;
+}
 
 
 
@@ -54,7 +86,6 @@ palvelut-ja-hinnasto {
 body {
     font-family: 'Scoutie Sans', sans-serif; /* , sans-serif määrittää varafontiksi sans-serif */
     color: #5C4F4A;
-    background-color: #EDE9E6;
 }
 
 .body-palvelut {
@@ -78,57 +109,6 @@ body {
     line-height: 40px;
 
 }
-
-.main-henkilokunta {
-    margin: 0 auto; 
-    max-width: 1200px;
-}
-
-.article-henkilokunta {
-    max-width: 100%;
-    margin-right: 20px;
-}
-
-.article-henkiloesittely {
-    max-width: 100%;
-    margin-right: 20px;
-}
-
-.section-henkilokunta {
-    display: flex;
-    align-items: center;
-    font-style: normal;
-    font-weight: 300;
-    font-size: 20px;
-}
-
-.section-henkiloesittely {
-    display: flex;
-    align-items: center;
-    font-style: normal;
-    font-weight: 300;
-    font-size: 20px;
-}
-
-.figure-henkilokunta {
-    flex: 1;
-    max-width: 100%;
-}
-
-.figure-henkiloesittely {
-    flex: 1;
-    max-width: 100%;
-}
-
-.henkilokunta-text {
-    flex: 1;
-}
-
-.henkiloesittely-text {
-    flex: 1;
-}
-
-
 
 /* Otsikon tyylitys */
 
