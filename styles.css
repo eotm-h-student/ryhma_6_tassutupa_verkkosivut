@@ -64,6 +64,7 @@ palvelut-ja-hinnasto {
 
 /* Erilliset selaimessa kaiken näkyvän sisällön erittelyt palvelut-ja-hinnasto.html -sivulla: 
 Tässä rajataan leveys ja keskitetään*/
+
 .body-palvelut {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -116,14 +117,18 @@ Tässä rajataan leveys ja keskitetään*/
     height: 300px;
     display: flex;
     border-radius: 138px 76px 76px 0px; /* Reunojen pyöristys */
-    
+
+
     background: 
-    url("./images/kuvituskuvat/koira/koiran-trimmaus-kuvituskuva.png") left bottom / contain no-repeat,
     radial-gradient(50% 50% at 50% 50%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%), #C9996B;
-
-
-
 }
+
+.img-palvelut {
+    background: center / contain no-repeat;
+    width: 300px;
+    height: 100%;
+}
+
 /* Linkkien tyylitys palvelut ja hinnasto sivuille.  */
 .a-palvelut{
     color: rgb(162, 189, 211);
