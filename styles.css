@@ -77,23 +77,30 @@ footer {
 }
 
 
+h1 {
+    font: 'Scoutie Sans' ;
+    font-size: 48px;
+    font-style: normal; /* Vaihtoehtoina: italic, normal ja ehkä joku muu? */
+    font-weight: 800; /* Extra bold */
+}
+/* Koko sivujen perusulkoasu oletuksena että vaalea tausta scoutie sans fontti ja fontin väri tummanruskea*/
+body {
+    font-family: 'Scoutie Sans', sans-serif; /* , sans-serif määrittää varafontiksi sans-serif */
+    color: #5C4F4A;
+    background-color: #EDE9E6;
+}
 
-
+/* ------------------------- Palvelut ja hinnasto sivun tyylitykset alkaa ------------------------- */
 
 /* Sisällytetään padding ja reunaviivat elementtien mittoihin palvelut-ja-hinnasto.html */
 palvelut-ja-hinnasto {
     box-sizing: border-box;
     width: 1335px;
     height: 607px;
-
 }
 
-/* Koko palvelut-ja-hinnasto.html sivun perusulkoasu oletuksena että vaalea tausta */
-body {
-    font-family: 'Scoutie Sans', sans-serif; /* , sans-serif määrittää varafontiksi sans-serif */
-    color: #5C4F4A;
-    background-color: #EDE9E6;
-}
+/* Erilliset selaimessa kaiken näkyvän sisällön erittelyt palvelut-ja-hinnasto.html -sivulla: 
+Tässä rajataan leveys ja keskitetään*/
 
 .body-palvelut {
     display: grid;
@@ -114,8 +121,6 @@ Tässä rajataan leveys ja keskitetään*/
     height: 360px;
 
 }
-<<<<<<< Updated upstream
-=======
 
 /* Otsikoiden tyylitys -palvelut ja hinnasto sivulle. */
 
@@ -159,7 +164,6 @@ Tässä rajataan leveys ja keskitetään*/
 /* ------------------------- Palvelut ja hinnasto sivun tyylitykset päätttyy ------------------------- */
 
 
->>>>>>> Stashed changes
 
 .main-henkilokunta {
     margin: 0 auto; 
@@ -209,41 +213,3 @@ Tässä rajataan leveys ja keskitetään*/
 .henkiloesittely-text {
     flex: 1;
 }
-
-
-
-/* Otsikon tyylitys */
-
-.h1-palvelut {
-    
-    width: 438px;
-    height: 62px;
-    font-style: normal;
-    font-weight: 800;
-    font-size: 48px;
-    line-height: 62px;
-    display: flex;
-    align-items: left;
-
-}
-
-/* Linkkien ulkoasu palvelut-ja-hinnasto.html */
-
-img {
-
-/* Kuvan tausta */
-
-width: 640px;
-height: 503px;
-background: radial-gradient(50% 50% at 50% 50%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%), #C9996B;
-border-radius: 138px 76px 76px 0px;
-
-}
-
-.a-palvelut{
-    color: rgb(162, 189, 211);
-    font-weight: 700;
-}
-
-
-
