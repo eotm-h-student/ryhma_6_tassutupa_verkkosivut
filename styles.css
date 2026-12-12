@@ -165,16 +165,7 @@ Tässä rajataan leveys ja keskitetään*/
 
 /* Linkkien ulkoasu palvelut-ja-hinnasto.html */
 
-img {
 
-/* Kuvan tausta */
-
-width: 640px;
-height: 503px;
-background: radial-gradient(50% 50% at 50% 50%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%), #C9996B;
-border-radius: 138px 76px 76px 0px;
-
-}
 
 .a-palvelut{
     color: rgb(162, 189, 211);
