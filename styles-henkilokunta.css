@@ -1,0 +1,317 @@
+@font-face {
+  font-family: 'Scoutie Sans', sans-serif;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(../fonts/Scoutie_Sans/ScoutieSans-VariableFont_wght.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Scoutie Sans', sans-serif;
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(../fonts/Scoutie_Sans/ScoutieSans-Italic-VariableFont_wght.ttf) format('truetype');
+}
+
+
+
+/* Tämä kaikille sivuille yhteiseksi?? Keskittää sisällön 1200px sisälle.*/
+
+body {
+    background-color: #EDE9E6;
+}
+
+.main-henkilokunta {
+    margin: 0 auto; 
+    max-width: 1200px;
+}
+
+/*--------------------HENKILÖKUNTASIVU--------------------*/
+
+/*--yleisesittelyn sisältö alkaa--*/
+
+.section-henkilokunta {
+    display: flex;
+    align-items: flex-start;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 20px;
+    margin-bottom: 80px;
+}
+
+.img-henkilokunta {
+    display: flex;
+    max-width: 100%;
+    border-radius: 75px 75px 75px 0px;
+    border: 1px solid black;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.473);
+}
+
+.henkilokunta-text {
+    flex: 1;
+    padding-right: 40px;
+    letter-spacing: 1px;
+}
+
+.henkilokunta-text h1 {
+    letter-spacing: 2px;
+    padding-bottom: 15px;
+}
+
+/*--yleisesittelyn sisältö päättyy--*/
+
+/*--henkilöesittelyiden sisältö alkaa--*/
+
+.section-henkiloesittely {
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 20px;
+    padding-bottom: 80px;
+}
+
+.henkiloesittely-image {
+    position: relative;
+    flex: 1;
+}
+
+/*--työntekijän kuva--*/
+.img-henkiloesittely {
+    display: block;
+    position: relative;
+    width: 75%;
+    border-radius: 50px;
+    left: 10%;
+    z-index: 1;
+    border: 1px solid black;
+    box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.473);
+}
+
+/*--vaaleanruskea tausta kuvalle--*/
+.section-henkiloesittely:before {
+    content: "";
+    position: absolute;
+    width: 95%;
+    height: 50%;
+    top: 150px;
+    background-color: #C9996B;
+    border-radius: 50px;
+    z-index: 0;
+}
+
+.henkiloesittely-text {
+    position: relative;
+    flex: 2;
+    z-index: 1;
+    margin-top: 150px;
+}
+
+.henkiloesittely-text h2 {
+    background-color: #C9996B;
+    font-weight: bold;
+    color: #EDE9E6;
+    width: 90%;
+    padding: 10px 30px;
+    border-radius: 15px 30px 15px 30px;
+    z-index: 2;
+    letter-spacing: 1px;
+}
+
+.henkiloesittely-text h3 {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.henkiloesittely-text p {
+    letter-spacing: 1px;
+}
+
+.bold-text {
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.nimilaatikko {
+    background-color: #EDE9E6;
+    width: 100%;
+    border-radius: 0px 0px 0px 40px;
+    padding: 0px 0px 5px 10px;
+    z-index: 1;
+}
+
+.esittelyteksti {
+    background-color: #5C4F4A;
+    color: #EDE9E6;
+    margin-left: 40px;
+    padding: 20px 30px;
+    border-radius: 0 50px 50px 50px;
+}
+
+.button-ajanvaraus {
+    background-color: #5C766D;
+    color: #EDE9E6;
+    padding: 5px 50px;
+    margin-top: 10px;
+    border-radius: 15px;
+    border: 1px;
+}
+
+.button-ajanvaraus i {
+    margin-left: 5px;
+}
+
+/*--henkilöesittelyiden sisältö päättyy--*/
+
+/* HEADER ALKAA */
+header {
+    padding: 32px 60px;
+    height: 240px;
+    background: #5C4F4A;
+    display: flex;  
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+}
+nav a {
+    color: EDE9E6;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+.logo img {
+    width: 90px;
+    height: auto;
+    background-color: transparent;
+    border-radius: 0;
+}
+.somelogot {
+   
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    
+}
+.somelogot img {    
+    width: 35px;
+    height: 35px;
+    background-color: transparent;
+    border-radius: 0;
+}
+
+/* HEADER PÄÄTTYY */
+
+
+/* FOOTER ALKAA */
+footer {
+    
+    height: 381px;
+    left: 0px;
+    top: 1463px;
+    background: #5C4F4A;
+    text-align: center
+}
+
+/* FOOTER PÄÄTTYY*/
+
+.etusivu {
+    background-color: #EDE9E6;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    text-align: left;
+}
+
+
+h1 {
+    font: 'Scoutie Sans' ;
+    font-size: 48px;
+    font-style: normal; /* Vaihtoehtoina: italic, normal ja ehkä joku muu? */
+    font-weight: 800; /* Extra bold */
+}
+/* Koko sivujen perusulkoasu oletuksena että vaalea tausta scoutie sans fontti ja fontin väri tummanruskea*/
+body {
+    margin: 0 auto;
+    font-family: 'Scoutie Sans', sans-serif; /* , sans-serif määrittää varafontiksi sans-serif */
+    color: #5C4F4A;
+    background-color: #EDE9E6;
+    
+}
+
+
+/* ------------------------- Palvelut ja hinnasto sivun tyylitykset alkaa ------------------------- */
+
+/* Sisällytetään padding ja reunaviivat elementtien mittoihin palvelut-ja-hinnasto.html */
+palvelut-ja-hinnasto {
+    box-sizing: border-box;
+    width: 1335px;
+    height: 607px;
+}
+
+/* Erilliset selaimessa kaiken näkyvän sisällön erittelyt palvelut-ja-hinnasto.html -sivulla: 
+Tässä rajataan leveys ja keskitetään*/
+
+.body-palvelut {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin: 0 auto;
+    line-height: 1.6;
+
+}
+
+/* Pääsisältö palvelut-ja-hinnasto.html: 
+Tässä rajataan leveys ja keskitetään*/
+.main-palvelut {
+    margin: 0 auto; /* Automaattinen sijoittelu, vakio on keskitys*/
+    width: 800px;
+    max-width: 800px;
+    height: 360px;
+
+}
+
+/* Otsikoiden tyylitys -palvelut ja hinnasto sivulle. */
+
+.h1-heading-palvelut {
+    margin: auto;
+    display: flex; 
+
+}
+
+.h2-heading-palvelut{
+    display: flex; 
+    justify-content: flex-start; /* sijoittaa kaikki h1 jälkeen tulevat sisällöt alkamaan vasemmalta */
+}
+
+
+.img-background-palvelut {
+
+    /* Kuvan tausta */
+    width: 100%;
+    height: 300px;
+    display: flex;
+    border-radius: 138px 76px 76px 0px; /* Reunojen pyöristys */
+
+
+    background: 
+    radial-gradient(50% 50% at 50% 50%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%), #C9996B;
+}
+
+
+
+/* Linkkien tyylitys palvelut ja hinnasto sivuille.  */
+.a-palvelut{
+    color: rgb(162, 189, 211);
+    font-weight: 700;
+}
+
+/* ------------------------- Palvelut ja hinnasto sivun tyylitykset päätttyy ------------------------- */
+
+
+
