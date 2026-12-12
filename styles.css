@@ -33,6 +33,27 @@ nav a {
     text-decoration: none;
     font-size: 30px;
 }
+
+img.logo {
+    width: 90px;
+    height: auto;
+    background-color: transparent;
+    border-radius: 0;
+}
+.somelogot {
+   
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    
+}
+.somelogot img {    
+    width: 35px;
+    height: 35px;
+    background-color: transparent;
+    border-radius: 0;
+}
+
 /* Footer */
 footer {
     
@@ -40,9 +61,14 @@ footer {
     left: 0px;
     top: 1463px;
     background: #5C4F4A;
-    text-align: 
-    font-size: 20px;
-    font-size: 32px;
+    text-align: center
+}
+
+.etusivu {
+    background-color: #EDE9E6;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    text-align: left;
 }
 
 
