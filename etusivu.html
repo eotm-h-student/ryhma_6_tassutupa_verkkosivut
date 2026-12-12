@@ -20,9 +20,9 @@
         </div>
         <nav>
             <ul>
-            <li><a href="#">Henkilökunta</a></li>
-            <li><a href="#">Palvelut ja hinnasto</a></li>
-            <li><a href="#">Ajanvaraus</a></li>
+            <li><a href="henkilokunta.html">Henkilökunta</a></li>
+            <li><a href="palvelut-ja-hinnasto.html">Palvelut ja hinnasto</a></li>
+            <li><a href="ajanvaraus.html">Ajanvaraus</a></li>
         </nav>
 
         <div class="somelogot">
@@ -37,22 +37,24 @@
         
         <div class="row">
             <div class="col pt-5">
-                <h2 class="text-center">Tervetuloa</h2>
-                <h1 class="text-center">Koirahoitola Tassupartioon!</h1>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt 
+                <h2 class="h2-etusivu">Tervetuloa</h2>
+                <h1 class="h1-nimi">Koirahoitola Tassupartioon!</h1>
+                <p class="p-esittely">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt 
                     ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco 
                     laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate 
                     velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
                     sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-                <button type="button" class="btn btn-danger">Varaa aika</button>
-            </div>   
+                <div class="etusivu-button">
+                    <a href="ajanvaraus.html">Varaa aika</a>
+                </div>
+                </div>   
             <div class="col pt-5">
                 <a href="#"><img src="images/etusivu/lauma.png" alt="koiralauma" width="640"></a>
             </div>
         </section>
 
         <section>
-            <h1 class="h1-etusivu">Asiakapalautteita</h1>
+            <h1 class="h1-palautteet">Asiakaspalautteita</h1>
             <blockquote>
                 <p>“Tässä lukee asiakaspalaute. Lorem ipsum dolor sit amet consectetur adipiscing elit.”</p>
                 <p>-Rolle</p>
@@ -75,16 +77,35 @@
 
 
         <footer>
-        <div class="logo">
+        <div class="footerlogo">
+            <a href="etusivu.html">
             <img src="images/logot/logo.png" alt="Tassupartion logo">
-            <p>Imatralla sijaitseva  lemmikkihoitola, joka tarjoaa hoito- ja trimmauspalveluita</p>
+            </a>
+            <p class="p-footerlogo">Imatralla sijaitseva  lemmikkihoitola, joka tarjoaa hoito- ja trimmauspalveluita</p>
         </div>
-        <div>
-            <p>Koirahoitola Tassupartio</p>
-            <p>Koirakuja 1</p>
-            <p>55100 Imatra</p>
-            <p>040 123 4567</p>
-            <p>info@tassupartio.fi</p>
+        <div class="footer-yhteystiedot">
+
+            <h2>Yhteystiedot</h2>
+
+            <div class="yhteystieto">
+                <img src="images/etusivu/andrsrxn_map-pin.png" alt="">
+                <p>
+                    Koirahoitola Tassupartio<br>
+                    Koirakuja 1<br>
+                    55100 Imatra
+                </p>
+            </div>
+
+            <div class="yhteystieto">
+                <img src="images/etusivu/puhelin.png" alt="">
+                <p>040 123 4567</p>
+            </div>
+
+            <div class="yhteystieto">
+                <img src="images/etusivu/kirje.png" alt="">
+                <p>info@tassupartio.fi</p>
+            </div>
+
         </div>
 
         </footer>

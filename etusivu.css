@@ -24,6 +24,7 @@ header {
     grid-template-columns: 1fr auto;
     grid-template-rows: 1fr 1fr;
     align-items: center;
+    margin-bottom: 80px;
 
 }
 /* LOGO */
@@ -84,15 +85,15 @@ nav ul li a {
     grid-row: 1;
 
     display: flex;
-    gap: 15px;
+    gap: 30px;
     justify-self: end;
     align-self: start;
 }
     
     
 .somelogot img {    
-    width: 35px;
-    height: 35px;
+    width: 45px;
+    height: 45px;
     background-color: transparent;
     border-radius: 0;
 }
@@ -104,30 +105,123 @@ nav ul li a {
 footer {
     
     height: 381px;
-    left: 0px;
-    top: 1463px;
     background: #5C4F4A;
-    text-align: center
+
+    display: grid;
+    grid-template-columns: 350px 350px;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
 }
+
+.footerlogo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.logo img {
+    width: 260px;
+    height: auto;
+    background-color: transparent;
+    border-radius: 0;
+}   
+.p-footerlogo{
+    max-width: 350px;
+    font-size: 18px;
+    text-align: left;
+    margin: 0;
+    color: #EDE9E6;
+}
+
+/* Yhteystiedot-otsikko */
+.footer-yhteystiedot h2 {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 10px 0;
+}
+
+/* Kuvake ja teksti vierekkäin */
+.yhteystieto {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Kuvakkeiden koko */
+.yhteystieto img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* Yhteystietojen tekstit */
+.yhteystieto p {
+    margin: 0;
+    font-size: 20px;
+    line-height: 20px;
+    color: #EDE9E6;
+    padding: 16px;
+    text-align: left;
+}
+
 
 /* FOOTER PÄÄTTYY*/
 
 /* ETUSIVU ALKAA*/
 .etusivu {
     background-color: #EDE9E6;
-    padding-top: 120px;
-    padding-bottom: 120px;
-    text-align: left;
+    text-align: center;
 }
 
-.h1-etusivu {
+.h1-nimi {
     
     
     font-style: normal;
-    padding-top: 60px;
-    padding-bottom: 600px;
+    padding-bottom: 24px;
     font-size: 40px;
+    font-weight: bold;
+    line-height: 40px;
+    text-align: left;
+
+}
+.h2-etusivu {
+    
+    
+    font-style: normal;
+    padding-bottom: 24px;
+    font-size: 32px;
+    line-height: 40px;
+    text-align: left;
+
+}
+.p-esittely{
+    font-style: normal;
+    font-size: 24px;
+    line-height: 40px;
+    text-align: left;
+}
+
+.etusivu-button a {
+    display: inline-block;
+    background-color: #5C766D;
+    color: #EDE9E6;
+    padding: 15px 70px;
+    font-size: 36px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+
+.h1-palautteet {
+    
+    
+    font-style: normal;
+    padding-top: 80px;
+    font-size: 40px;
+    font-weight: bold;
     line-height: 62px;
     text-align: center;
-
 }
