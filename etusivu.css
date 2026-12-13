@@ -1,0 +1,304 @@
+@font-face {
+  font-family: 'Scoutie Sans', sans-serif;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(../fonts/Scoutie_Sans/ScoutieSans-VariableFont_wght.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Scoutie Sans', sans-serif;
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(../fonts/Scoutie_Sans/ScoutieSans-Italic-VariableFont_wght.ttf) format('truetype');
+}
+
+/* --------------------HEADER ALKAA-------------------- */
+header {
+    padding: 32px 60px;
+    height: 240px;
+    background: #5C4F4A;
+
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+    margin-bottom: 80px;
+
+}
+/* LOGO */
+.logo {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    justify-self: start;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+    background-color: transparent;
+    border-radius: 0;
+}
+/* HEADERIN OIKEA PUOLI */
+.header-oikea {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+/*NAVIGOINTIPAINIKKEET*/
+nav {
+    grid-column: 2;
+    grid-row: 2;
+
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-self: end;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 20px
+}
+nav ul li a {
+    color: #EDE9E6;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+/*SOMELOGOJEN SIJAINNIT*/
+.somelogot {
+   
+    grid-column: 2;
+    grid-row: 1;
+
+    display: flex;
+    gap: 30px;
+    justify-self: end;
+    align-self: start;
+}
+    
+    
+.somelogot img {    
+    width: 45px;
+    height: 45px;
+    background-color: transparent;
+    border-radius: 0;
+}
+
+/* ----------------------------HEADER PÄÄTTYY-------------------------- */
+
+
+/* ----------------------------FOOTER ALKAA--------------------------- */
+footer {
+    
+    height: 381px;
+    background: #5C4F4A;
+
+    display: grid;
+    grid-template-columns: 350px 350px;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+
+.footerlogo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.logo img {
+    width: 260px;
+    height: auto;
+    background-color: transparent;
+    border-radius: 0;
+}   
+.p-footerlogo{
+    max-width: 350px;
+    font-size: 18px;
+    text-align: left;
+    margin: 0;
+    color: #EDE9E6;
+}
+
+/* Yhteystiedot-otsikko */
+.footer-yhteystiedot h2 {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 10px 0;
+}
+
+/* Kuvake ja teksti vierekkäin */
+.yhteystieto {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Kuvakkeiden koko */
+.yhteystieto img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* Yhteystietojen tekstit */
+.yhteystieto p {
+    margin: 0;
+    font-size: 20px;
+    line-height: 20px;
+    color: #EDE9E6;
+    padding: 16px;
+    text-align: left;
+}
+
+
+/* ----------------------------FOOTER PÄÄTTYY----------------------------------------*/
+
+/* ----------------------------ETUSIVU ALKAA-----------------------------------------*/
+.etusivu {
+    background-color: #EDE9E6;
+    text-align: center;
+}
+
+.h1-nimi {
+    
+    
+    font-style: normal;
+    padding-bottom: 24px;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 40px;
+    text-align: left;
+
+}
+.h2-etusivu {
+    
+    
+    font-style: normal;
+    padding-bottom: 24px;
+    font-size: 32px;
+    line-height: 40px;
+    text-align: left;
+
+}
+.p-esittely{
+    font-style: normal;
+    font-size: 24px;
+    line-height: 40px;
+    text-align: left;
+}
+
+.etusivu-button a {
+    display: inline-block;
+    background-color: #5C766D;
+    color: #EDE9E6;
+    padding: 15px 70px;
+    font-size: 36px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+/* ASIAKASPALAUTEOSIO*/
+
+/*palauteotsikko*/
+.h1-palautteet {
+    
+    font-style: normal;
+    padding-top: 80px;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 62px;
+    text-align: center;
+}
+
+.palaute-osio {
+    display: block;
+    width: 100%;
+    background-color: #EBE8E3;
+    padding: 80px 20px;
+    box-sizing: border-box;
+}
+
+.kortit-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+blockquote {
+    display: flex;
+    flex-direction: column;
+    background-color: #5C766D;
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10%;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    color: #F4F1EF;
+}
+
+blockquote figure{
+    margin: 0 0 20px 0;
+    width: 100%;
+}
+
+blockquote figure img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+/* Pitää tekstin ylhäällä ja nimen + tähdet alhaalla */
+.kortti-sisalto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+figcaption {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.nimi {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.tahdet-kuva {
+    width: 110px;
+    height: auto;
+    display: block;
+}
