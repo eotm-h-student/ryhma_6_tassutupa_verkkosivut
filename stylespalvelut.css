@@ -89,17 +89,15 @@ Tässä rajataan leveys ja keskitetään*/
     font-family: "Scoutie Sans", sans-serif;
     margin-top: 40px;
     margin-bottom: 32px;
-    /* Jos kortti on 2-palstaisen gridin sisällä oikeassa sarakkeessa, poista margin-inline: auto; 
-       jos se on oma lohkonsa gridin alla, pidä margin-inline: auto; */
     margin-inline: auto; 
-    box-shadow: 0 12px 32px rgba(61, 52, 47, 0.08); /* Erittäin kevyt, lämmin varjo nostaa kortin pehmeästi taustasta */
+    box-shadow: 0 12px 32px rgba(61, 52, 47, 0.08); /* Nostaa kortin pehmeästi taustasta */
 }
 
 .palvelukortti-otsikko-spa {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    align-items: baseline; /* Tasaa hinnan ja otsikon tekstin alareunan mukaan – siistimpi typografia */
+    align-items: baseline; /* Tasaa hinnan ja otsikon tekstin alareunan mukaan. */
     gap: 16px;
     width: 100%;
     padding: 24px 32px; /* Enemmän hengitystilaa sivuille */
@@ -146,7 +144,7 @@ Tässä rajataan leveys ja keskitetään*/
     height: 210px;
     flex-shrink: 0;
     object-fit: cover;
-    /* Yhdistää kortin muotokielen sivun pääkuvaan! */
+    /* Yhdistää kortin muotokielen sivun pääkuvaan. */
     border-radius: 28px 28px 28px 0; 
 }
 
@@ -187,12 +185,6 @@ Tässä rajataan leveys ja keskitetään*/
 .painike:hover {
     background-color: #4f685F;
     transform: translateY(-1px); /* Pieni, hienovarainen nosto hoverissa */
-}
-
-/* Linkkien tyylitys palvelut ja hinnasto sivuille.  */
-.a-palvelut{
-    color: rgb(162, 189, 211);
-    font-weight: 700;
 }
 
 /* ------------------------- Palvelut ja hinnasto sivun tyylitykset päätttyy ------------------------- */
