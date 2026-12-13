@@ -38,7 +38,7 @@ Tässä rajataan leveys ja keskitetään*/
     grid-template-columns: 1fr 1fr;
     gap: 40px 64px;
     align-items: start;
-    margin: 0 auto;
+    margin: 0 auto; /* Automaattinen sijoittelu välistyksille */
     margin-bottom: 20px;
     line-height: 1.6;
 }
@@ -47,7 +47,7 @@ Tässä rajataan leveys ja keskitetään*/
 Tässä rajataan leveys ja keskitetään*/
 
 .main-palvelut {
-    margin: 0 auto; /* Automaattinen sijoittelu, vakio on keskitys*/
+    margin: 0 auto;
     width: 90%;
     max-width: 1140px;
     height: 100%; 
@@ -66,7 +66,7 @@ Tässä rajataan leveys ja keskitetään*/
 /* Spa-osion jaottelu ja hienovarainen erotin */
 .spa-osio {
     display: grid;
-    /* Vasen sarake ottaa vain otsikon vaatiman tilan (max 280px), loput tekstille */
+    /* Vasen sarake (Otsikko) ottaa vähemmän tilaa (max 280px), loppu tila tekstille */
     grid-template-columns: minmax(180px, 280px) 1fr; 
     gap: 32px; /* Otsikon ja tekstin väli */
     align-items: start;
@@ -83,9 +83,9 @@ Tässä rajataan leveys ja keskitetään*/
 
 .palvelukortti-spa {
     width: 100%;
-    max-width: 760px; /* Hieman leveämpi, jotta sisällölle jää ilmaa */
+    max-width: 760px; 
     overflow: hidden;
-    border-radius: 32px; /* Pehmeämpi, yhtenäinen pyöristys */
+    border-radius: 32px; /* Yhtenäinen pyöristys */
     font-family: "Scoutie Sans", sans-serif;
     margin-top: 40px;
     margin-bottom: 32px;
@@ -100,7 +100,7 @@ Tässä rajataan leveys ja keskitetään*/
     align-items: baseline; /* Tasaa hinnan ja otsikon tekstin alareunan mukaan. */
     gap: 16px;
     width: 100%;
-    padding: 24px 32px; /* Enemmän hengitystilaa sivuille */
+    padding: 20px 24px; /* Otsikko-osion tilan määritys */
     background: #c9996b;
     color: #3d342f;
     box-sizing: border-box;
