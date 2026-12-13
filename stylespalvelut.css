@@ -49,7 +49,7 @@ Tässä rajataan leveys ja keskitetään*/
 .main-palvelut {
     margin: 0 auto;
     width: 90%;
-    max-width: 1140px;
+    max-width: 1200px;
     height: 100%; 
 }
 
@@ -78,6 +78,7 @@ Tässä rajataan leveys ja keskitetään*/
     width: 80%;
     height: 100%;
     align-content: center;
+    /* box-shadow: 0 12px 32px rgba(61, 52, 47, 0.197); Nostaa kortin pehmeästi taustasta */
 
 }
 
@@ -109,7 +110,7 @@ Tässä rajataan leveys ja keskitetään*/
 .palvelukortti-otsikko-spa h3 {
     flex: 1 1 auto;
     margin: 0;
-    font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+    font-size: clamp(24px, 2.5vw, 28px); /* viewport width = vw */
     font-weight: 750;
     line-height: 1.2;
 }
@@ -117,7 +118,7 @@ Tässä rajataan leveys ja keskitetään*/
 .palvelukortti-otsikko-spa p {
     flex: 0 0 auto;
     margin: 0;
-    font-size: 1.0625rem;
+    font-size: 20px;
     font-weight: 700;
     text-align: right;
     white-space: nowrap;
@@ -155,7 +156,7 @@ Tässä rajataan leveys ja keskitetään*/
 
 .palvelukortti-kuvaus p {
     margin: 0;
-    font-size: 17px; 
+    font-size: 20px; 
     line-height: 1.65; /* Enemmän riviväliä tummalla pohjalla */
 }
 
@@ -170,7 +171,7 @@ Tässä rajataan leveys ja keskitetään*/
     border-radius: 999px;
     background-color: #566F65;
     color: #F4F1EF;
-    font-size: 1.0625rem;
+    font-size: 20px;
     font-weight: 700;
     text-decoration: none;
     transition: background-color 0.2s ease, transform 0.15s ease;
