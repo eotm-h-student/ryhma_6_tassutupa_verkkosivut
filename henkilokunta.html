@@ -3,37 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta description="kuvaus" content="Tassupartion henkilökunnan esittely">
     
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="etusivu.css">
     <link rel="stylesheet" href="styles-henkilokunta.css">
 
     <title>Henkilökunta</title>
 </head>
 
 <body>
+    
     <header>
+        <div class="logo">
+            <a href="etusivu.html">
+            <img src="images/logot/logo.png" alt="Tassupartion logo">
+            </a>
+        </div>
+        
+        <button class="menu-toggle" type="button"
+                aria-label="Avaa valikko"
+                aria-expanded="false"
+                aria-controls="paavalikko">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="paavalikko">
+            <ul>
+                <li><a href="henkilokunta.html">Henkilökunta</a></li>
+                <li><a href="palvelut-ja-hinnasto.html">Palvelut ja hinnasto</a></li>
+                <li><a href="ajanvaraus.html">Ajanvaraus</a></li>
+            </ul>
+        </nav>
+
+        <div class="somelogot">
+            <a href="https://www.facebook.com/" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" aria-label="Facebook">
+                <i class="fa-brands fa-instagram"></i></a>
+        </div>
     </header>
     
     <main class="main-henkilokunta">
 
-        <section class="section-henkilokunta">
+        <div class="section-henkilokunta">
 
             <div class="henkilokunta-text">
                 <h1>Henkilökuntamme</h1>
-
-                <article>
-                    <p>Henkilökuntamme muodostuu ammattitaitoisesta... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dignissim mi eget efficitur tincidunt. Praesent mauris nisl, fringilla id rhoncus id, posuere vitae sapien. Aenean eu ante ipsum. Nulla hendrerit consequat magna id lacinia. Fusce non dictum erat, ut venenatis leo. Integer gravida rhoncus elit. Praesent gravida mollis mollis. Proin euismod risus orci, ac vehicula enim pretium eget.</p>
-                </article>
+                <p>Henkilökuntamme muodostuu ammattitaitoisesta... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dignissim mi eget efficitur tincidunt. Praesent mauris nisl, fringilla id rhoncus id, posuere vitae sapien. Aenean eu ante ipsum. Nulla hendrerit consequat magna id lacinia. Fusce non dictum erat, ut venenatis leo. Integer gravida rhoncus elit. Praesent gravida mollis mollis. Proin euismod risus orci, ac vehicula enim pretium eget.</p>
             </div>
             
-            <div>
+            <div class="henkilokunta-image">
                 <img class="img-henkilokunta" src="images/henkilokunta/ryhmakuva.png" alt="Ryhmäkuva Tassupartion henkilökunnasta.">
             </div>
 
-        </section>
+        </div>
 
-        <section class="section-henkiloesittely">
+        <div class="section-henkiloesittely">
             
             <div class="henkiloesittely-image">
                 <img  class="img-henkiloesittely" src="images/henkilokunta/meikalainen_kuva.png" alt="Kuva Maija Meikäläisestä koirien kanssa.">
@@ -46,16 +71,16 @@
                 </article>
 
                 <article class="esittelyteksti">
-                    <h3>Koirankouluttaja</h3>
-                    <p>maija.meikalainen@tassupartio.fi</p>
-                    <p>Olen kouluttanut koiria viisi vuotta... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dignissim mi eget efficitur tincidunt. Praesent mauris nisl, fringilla id rhoncus id, posuere vitae sapien. Aenean eu ante ipsum. Nulla hendrerit consequat magna id lacinia. Fusce non dictum erat, ut venenatis leo. Integer gravida rhoncus elit. Praesent gravida mollis mollis. Proin euismod risus orci, ac vehicula enim pretium eget.</p>
+                    <h3>Koiranhoitaja</h3>
+                    <p><a href="mailto:maija.meikalainen@tassupartio.fi">maija.meikalainen@tassupartio.fi</a></p>
+                    <p>Olen hoitanut koiria viisi vuotta... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dignissim mi eget efficitur tincidunt. Praesent mauris nisl, fringilla id rhoncus id, posuere vitae sapien. Aenean eu ante ipsum. Nulla hendrerit consequat magna id lacinia. Fusce non dictum erat, ut venenatis leo. Integer gravida rhoncus elit. Praesent gravida mollis mollis. Proin euismod risus orci, ac vehicula enim pretium eget.</p>
                 </article>
 
             </div>
             
-        </section>
+        </div>
 
-        <section class="section-henkiloesittely">
+        <div class="section-henkiloesittely">
             
             <div class="henkiloesittely-image">
                 <img  class="img-henkiloesittely" src="images/henkilokunta/nollinen_kuva.png" alt="Kuva Maija Meikäläisestä koirien kanssa.">
@@ -68,16 +93,16 @@
                 </article>
 
                 <article class="esittelyteksti">
-                    <h3>Koiranhoitaja</h3>
-                    <p>ninni.nollinen@tassupartio.fi</p>
+                    <h3>Trimmaaja</h3>
+                    <p><a href="mailto:ninni.nollinen@tassupartio.fi">ninni.nollinen@tassupartio.fi</a></p>
                     <p>Olen tehnyt trimmauksia... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dignissim mi eget efficitur tincidunt. Praesent mauris nisl, fringilla id rhoncus id, posuere vitae sapien. Aenean eu ante ipsum. Nulla hendrerit consequat magna id lacinia. Fusce non dictum erat, ut venenatis leo. Integer gravida rhoncus elit.</p>
                 </article>
                 
             </div>
             
-        </section>
+        </div>
 
-                <section class="section-henkiloesittely">
+                <div class="section-henkiloesittely">
             
             <div class="henkiloesittely-image">
                 <img  class="img-henkiloesittely" src="images/henkilokunta/jakkinen_kuva.png" alt="Kuva Maija Meikäläisestä koirien kanssa.">
@@ -91,18 +116,76 @@
 
                 <article class="esittelyteksti">
                     <h3>Ulkoiluttaja</h3>
-                    <p>jukka.jakkinen@tassupartio.fi</p>
+                    <p><a href="mailto:jukka.jakkinen@tassupartio.fi">jukka.jakkinen@tassupartio.fi</a></p>
                     <p>Olen ulkoiluttanut koiria... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dignissim mi eget efficitur tincidunt. Praesent mauris nisl, fringilla id rhoncus id, posuere vitae sapien. Aenean eu ante ipsum. Nulla hendrerit consequat magna id lacinia. Fusce non dictum erat, ut venenatis leo. Integer gravida rhoncus elit.</p>
                 </article>
                 
             </div>
             
-        </section>
+        </div>
 
     </main>
-    
+
     <footer>
-    </footer>
+        <div class="footerlogo">
+            <a href="etusivu.html">
+            <img src="images/logot/logo.png" alt="Tassupartion logo">
+            </a>
+            <p class="p-footerlogo">Imatralla sijaitseva  lemmikkihoitola, joka tarjoaa hoito- ja trimmauspalveluita</p>
+        </div>
+        
+        <div class="footer-yhteystiedot">
+
+            <h2>Yhteystiedot</h2>
+
+            <div class="yhteystieto">
+                <a href="https://maps.app.goo.gl/jqNKXFxz37NN26M76"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="osoite-linkki">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <p>
+                        Koirahoitola Tassupartio<br>
+                        Koirakuja 1<br>
+                        55100 Imatra
+                    </p>
+                </a>
+            </div>
+
+            <div class="yhteystieto">
+                <i class="fa-solid fa-phone"></i>
+                <p>040 123 4567</p>
+            </div>
+
+            <div class="yhteystieto">
+                <i class="fa-solid fa-envelope"></i>
+                <p>info@tassupartio.fi</p>
+            </div>
+
+        </div>
+
+        </footer>
+        
+    <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector("#paavalikko");
+
+    menuToggle.addEventListener("click", function() {
+        const isOpen = nav.classList.toggle("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Sulje valikko" : "Avaa valikko"
+        );
+
+        menuToggle.querySelector("i").className = isOpen
+            ? "fa-solid fa-xmark"
+            : "fa-solid fa-bars";
+    });
+    </script>
 
 </body>
 </html>
