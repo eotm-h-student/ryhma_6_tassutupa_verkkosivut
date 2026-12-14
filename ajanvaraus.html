@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta description="kuvaus" content="Tassupartion henkilökunnan esittely">
     
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="etusivu.css">
     <link rel="stylesheet" href="styles-henkilokunta.css">
 
     <title>Ajanvaraus</title>
@@ -14,6 +14,33 @@
 
 <body>
     <header>
+        <div class="logo">
+            <a href="etusivu.html">
+            <img src="images/logot/logo.png" alt="Tassupartion logo">
+            </a>
+        </div>
+        
+        <button class="menu-toggle" type="button"
+                aria-label="Avaa valikko"
+                aria-expanded="false"
+                aria-controls="paavalikko">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="paavalikko">
+            <ul>
+                <li><a href="henkilokunta.html">Henkilökunta</a></li>
+                <li><a href="palvelut-ja-hinnasto.html">Palvelut ja hinnasto</a></li>
+                <li><a href="ajanvaraus.html">Ajanvaraus</a></li>
+            </ul>
+        </nav>
+
+        <div class="somelogot">
+            <a href="https://www.facebook.com/" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" aria-label="Facebook">
+                <i class="fa-brands fa-instagram"></i></a>
+        </div>
     </header>
     
     <main class="main-henkilokunta">
@@ -23,13 +50,15 @@
             <div class="henkilokunta-text">
                 <h1>Ajanvaraus</h1>
 
-                <article>
+                <div>
                     <p>Ajan varaaminen onnistuu joko verkossa tai puhelimitse. Ota yhteyttä soittamalla jos et löydä sopivaa aikaa!</p>
                     <p class="bold-text">Ajanvaraukset puhelimitse arkisin klo 9–15 numerosta 040 123 4567.</p>
                     <p class="bold-text">Voit myös tehdä ajanvarauksen verkosta täällä:</p>
-
-                    <button class="button-ajanvaraus">Varaa aika <i class="fa-solid fa-circle-chevron-right"></i></button>
-                </article>
+                </div>
+                    
+                <div class="button-ajanvaraus">
+                    <a href="https://santatracker.google.com/">Varaa aika <i class="fa-solid fa-circle-chevron-right"></i></a>
+                </div>
             </div>
             
             <div>
@@ -41,7 +70,65 @@
     </main>
     
     <footer>
-    </footer>
+        <div class="footerlogo">
+            <a href="etusivu.html">
+            <img src="images/logot/logo.png" alt="Tassupartion logo">
+            </a>
+            <p class="p-footerlogo">Imatralla sijaitseva  lemmikkihoitola, joka tarjoaa hoito- ja trimmauspalveluita</p>
+        </div>
+        
+        <div class="footer-yhteystiedot">
+
+            <h2>Yhteystiedot</h2>
+
+            <div class="yhteystieto">
+                <a href="https://maps.app.goo.gl/jqNKXFxz37NN26M76"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="osoite-linkki">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <p>
+                        Koirahoitola Tassupartio<br>
+                        Koirakuja 1<br>
+                        55100 Imatra
+                    </p>
+                </a>
+            </div>
+
+            <div class="yhteystieto">
+                <i class="fa-solid fa-phone"></i>
+                <p>040 123 4567</p>
+            </div>
+
+            <div class="yhteystieto">
+                <i class="fa-solid fa-envelope"></i>
+                <p>info@tassupartio.fi</p>
+            </div>
+
+        </div>
+
+        </footer>
+        
+    <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector("#paavalikko");
+
+    menuToggle.addEventListener("click", function() {
+        const isOpen = nav.classList.toggle("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Sulje valikko" : "Avaa valikko"
+        );
+
+        menuToggle.querySelector("i").className = isOpen
+            ? "fa-solid fa-xmark"
+            : "fa-solid fa-bars";
+    });
+    </script>
 
 </body>
 </html>
