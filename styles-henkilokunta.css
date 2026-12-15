@@ -227,10 +227,9 @@ a:hover {
 
 /*------Ajanvaraussivun omat tyylittelyt päättyy------*/
 
+/*--------------------TABLETTINÄKYMÄ--------------------*/
 
-/*--------------------RESPONSIIVISUUS----------------------*/
-
-@media (max-width: 1000px) {
+@media (max-width: 1024px) {
 
     /* Henkilökunnan yleisesittely */
     .section-henkilokunta {
