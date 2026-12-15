@@ -228,6 +228,11 @@ a:hover {
     text-decoration: none;
 }
 
+a[href^="tel:"] {
+    color: inherit;
+    text-decoration: none;
+}
+
 
 /*------Ajanvaraussivun omat tyylittelyt päättyy------*/
 
