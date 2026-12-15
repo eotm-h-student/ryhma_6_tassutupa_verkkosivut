@@ -331,6 +331,7 @@ a:hover {
 
     .henkilokunta-text {
         width: 100%;
+        margin: 0 auto;
     }
 
     .henkilokunta-image {
@@ -365,6 +366,12 @@ a:hover {
         width: 85%;
         max-width: 320px;
         min-width: 0;
+    }
+
+    .button-ajanvaraus {
+        display: flex;
+        flex: 1;
+        justify-content: center;
     }
 
 }
