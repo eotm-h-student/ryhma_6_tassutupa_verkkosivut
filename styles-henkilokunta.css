@@ -58,7 +58,7 @@ body {
     width: 100%;
     max-width: 600px;
     height: auto;
-    border-radius: 138px 76px 76px 0px;
+    border-radius: 75px 75px 75px 0px;
     border: 1px solid black;
     box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.473);
 }
@@ -106,7 +106,7 @@ body {
     max-width: 320px;
     min-width:220px;
     width: 85%;
-    border-radius: 30px;
+    border-radius: 40px 40px 40px 0px;
     left: 10%;
     z-index: 1;
     border: 1px solid black;
@@ -258,9 +258,9 @@ a:hover {
 
     .img-henkilokunta {
         max-width: 100%;
-        border-radius: 35px;
         height: auto;
         margin: 20x;
+        border-radius: 40px 40px 40px 0;
     }
 
     /* Työntekijöiden esittelyt */
