@@ -1,68 +1,100 @@
-<!DOCKTYPE html>
+<!DOCTYPE html>
 <html lang="fi">
-    <head>
-        <meta charset="UTF-8"> <!-- Tämän ansiosta mm. ääkköset toimivat oikein. -->
-        <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Käytä laitteen näytön leveyttä.-->
-        <meta description="" content="Koirahoitola Tassupartion palvelut ja hinnasto.">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-        <link rel="stylesheet" href="stylespalvelut.css">
-        <title>Palvelut ja hinnasto</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Koirahoitola Tassupartion palvelut ja hinnasto.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="stylespalvelut.css">
+    <link rel="stylesheet" href="etusivu.css">
+    <title>Palvelut ja hinnasto</title>
+</head>
 
-    </head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logot/logo.png" alt="Tassupartion logo">
+            </a>
+        </div>
 
+        <button class="menu-toggle" type="button"
+                aria-label="Avaa valikko"
+                aria-expanded="false"
+                aria-controls="paavalikko">
+            <i class="fa-solid fa-bars"></i>
+        </button>
 
-    <body>
-        <main class="main-palvelut">
-            <section class="hero-palvelut">
-                <div class="hero-palvelut-teksti">
-                    <h1 class="h1-heading-palvelut">Palvelut ja hinnasto</h1>
+        <nav id="paavalikko">
+            <ul>
+                <li><a href="henkilokunta.html">Henkilökunta</a></li>
+                <li><a href="palvelut-ja-hinnasto.html">Palvelut ja hinnasto</a></li>
+                <li><a href="ajanvaraus.html">Ajanvaraus</a></li>
+            </ul>
+        </nav>
 
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
-                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
-                    Excepteur sint occaecat cupidatat non proident, 
-                    sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <div class="somelogot">
+            <a href="https://www.facebook.com/" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </div>
+    </header>
 
-                    <a class="painike" href="ajanvaraus.html">
-                    Varaa aika trimmauspalveluun
-                    <span aria-hidden="true">→</span> <!-- Määritetään että tätä nuolta ei huomioida käytettävyyden rajapinnoissa -->
-                    </a>
+    <main class="main-palvelut">
+        <section class="hero-palvelut">
+            <div class="hero-palvelut-teksti">
+                <h1 class="h1-heading-palvelut">Palvelut ja hinnasto</h1>
 
-                    </div>
-
-                    <div class="img-palvelut">
-                        <img src="./images/kuvituskuvat/koira/koiran-trimmaus-kuvituskuva.jpg" alt="Yorkshirenterrieri trimmattavana" class="img-palvelut">
-                    </div>
-                    
-
-
-                
-            </section>
-            <div class="col">
-            <article class="spa-osio">
-                <h1 class="h2-heading-palvelut">Spa-palvelut</h1>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
-                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
-                    Excepteur sint occaecat cupidatat non proident, 
-                    sunt in culpa qui officia deserunt mollit anim id est laborum.</p> 
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                Excepteur sint occaecat cupidatat non proident, 
+                sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+                    <!-- Sisällysluettelo hero-osiossa -->
+                <div class="hero-sisallysluettelo" role="navigation" aria-label="Siirry palveluryhmään">
+                    <p class="sisallysluettelo-otsikko">Siirry suoraan palveluun:</p>
+                    <ul>
+                        <li><a href="#trimmauspalvelut">Koiran trimmauspalvelut</a></li>
+                        <li><a href="#koiranhoitopalvelut">Koiranhoitopalvelut</a></li>
+                        <li><a href="#koiran ulkoilutuspalvelut">Koiran ulkoilutuspalvelut</a></li>
+                    </ul>
                 </div>
-            </article>
+
+                <a class="painike" href="ajanvaraus.html">
+                    Varaa aika koiranhoitoon
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
+                </a>
+            </div>
+
+            <div class="hero-img-wrapper">
+                <img src="./images/kuvituskuvat/koira/koiran-trimmaus-kuvituskuva.jpg" alt="Yorkshirenterrieri trimmattavana" class="img-palvelut">
+            </div>
+        </section>
+
+        <!-- 1. Palveluryhmä -->
+        <article id="trimmauspalvelut" class="spa-osio">
+            <h2 class="h2-heading-palvelut">Koiran trimmauspalvelut</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                Excepteur sint occaecat cupidatat non proident, 
+                sunt in culpa qui officia deserunt mollit anim id est laborum.</p> 
+        </article>
 
         <article class="palvelukortti-spa">
-            <header class="palvelukortti-otsikko-spa">
-                <h3> Trimmaus </h3>
-                <p>Hinta alkaen 45€</p>
-            </header>
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Kevyt siistiminen ja kynsienleikkuu</h3>
+                <p>Hinta alkaen 35€</p>
+            </div>
 
             <div class="palvelukortti-sisältö-spa">
-                
                 <div class="palvelukortti-kuvaus">
-                    <img
-                    src="./images/kuvituskuvat/koira/koiran-spa-kuvituskuva.jpg" 
-                    class="img-palvelukortti-spa"
-                    >
-                    
+                    <img src="./images/kuvituskuvat/koira/Koiran-trimmaus-siistiminen.jpg" alt="" class="img-palvelukortti-spa">
                     <div>
                         <p>
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
@@ -75,27 +107,21 @@
                 </div>
 
                 <a class="painike" href="ajanvaraus.html">
-                    Varaa aika trimmauspalveluun
-                    <span aria-hidden="true">→</span>
+                    Varaa aika koiran trimmauspalveluun
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
                 </a>
             </div>
-
         </article>
 
-                <article class="palvelukortti-spa">
-            <header class="palvelukortti-otsikko-spa">
-                <h3> Trimmaus </h3>
-                <p>Hinta alkaen 45€</p>
-            </header>
+        <article class="palvelukortti-spa">
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Pesu, föönaus ja perusleikkaus</h3>
+                <p>Hinta alkaen 65€</p>
+            </div>
 
             <div class="palvelukortti-sisältö-spa">
-                
                 <div class="palvelukortti-kuvaus">
-                    <img
-                    src="./images/kuvituskuvat/koira/koiran-spa-kuvituskuva.jpg" 
-                    class="img-palvelukortti-spa"
-                    >
-                    
+                    <img src="./images/kuvituskuvat/koira/Koira-föönattavana.jpg" alt="" class="img-palvelukortti-spa">
                     <div>
                         <p>
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
@@ -108,27 +134,21 @@
                 </div>
 
                 <a class="painike" href="ajanvaraus.html">
-                    Varaa aika trimmauspalveluun
-                    <span aria-hidden="true">→</span>
+                    Varaa aika koiran trimmauspalveluun
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
                 </a>
             </div>
-
         </article>
 
-                <article class="palvelukortti-spa">
-            <header class="palvelukortti-otsikko-spa">
-                <h3> Trimmaus </h3>
-                <p>Hinta alkaen 45€</p>
-            </header>
+        <article class="palvelukortti-spa">
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Täydellinen Spa-trimmaus ja syvähoito</h3>
+                <p>Hinta alkaen 89€</p>
+            </div>
 
             <div class="palvelukortti-sisältö-spa">
-                
                 <div class="palvelukortti-kuvaus">
-                    <img
-                    src="./images/kuvituskuvat/koira/koiran-spa-kuvituskuva.jpg" 
-                    class="img-palvelukortti-spa"
-                    >
-                    
+                    <img src="./images/kuvituskuvat/koira/koiran-spa-kuvituskuva.jpg" alt="" class="img-palvelukortti-spa">
                     <div>
                         <p>
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
@@ -141,38 +161,31 @@
                 </div>
 
                 <a class="painike" href="ajanvaraus.html">
-                    Varaa aika trimmauspalveluun
-                    <span aria-hidden="true">→</span>
+                    Varaa aika koiran trimmauspalveluun
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
                 </a>
             </div>
-
         </article>
 
-            <div class="col">
-            <article class="spa-osio">
-                <h1 class="h2-heading-palvelut">Spa-palvelut</h1>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
-                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
-                    Excepteur sint occaecat cupidatat non proident, 
-                    sunt in culpa qui officia deserunt mollit anim id est laborum.</p> 
-                </div>
-            </article>
+        <!-- 2. Palveluryhmä -->
+        <article id="koiranhoitopalvelut" class="spa-osio">
+            <h2 class="h2-heading-palvelut">Koiranhoitopalvelut</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                Excepteur sint occaecat cupidatat non proident, 
+                sunt in culpa qui officia deserunt mollit anim id est laborum.</p> 
+        </article>
 
-                <article class="palvelukortti-spa">
-            <header class="palvelukortti-otsikko-spa">
-                <h3> Trimmaus </h3>
-                <p>Hinta alkaen 45€</p>
-            </header>
+        <article class="palvelukortti-spa">
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Päivähoito (Koirapäiväkoti)</h3>
+                <p>Hinta alkaen 35€/päivä</p>
+            </div>
 
             <div class="palvelukortti-sisältö-spa">
-                
                 <div class="palvelukortti-kuvaus">
-                    <img
-                    src="./images/kuvituskuvat/koira/koiran-spa-kuvituskuva.jpg" 
-                    class="img-palvelukortti-spa"
-                    >
-                    
+                    <img src="./images/kuvituskuvat/koira/Koira-lähikuva.jpg" alt="" class="img-palvelukortti-spa">
                     <div>
                         <p>
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
@@ -185,27 +198,21 @@
                 </div>
 
                 <a class="painike" href="ajanvaraus.html">
-                    Varaa aika trimmauspalveluun
-                    <span aria-hidden="true">→</span>
+                    Varaa aika koiranhoitopalveluihin
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
                 </a>
             </div>
-
         </article>
 
-                <article class="palvelukortti-spa">
-            <header class="palvelukortti-otsikko-spa">
-                <h3> Trimmaus </h3>
-                <p>Hinta alkaen 45€</p>
-            </header>
+        <article class="palvelukortti-spa">
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Yöpyminen / Vuorokausihoito</h3>
+                <p>Hinta alkaen 50€/vrk</p>
+            </div>
 
             <div class="palvelukortti-sisältö-spa">
-                
                 <div class="palvelukortti-kuvaus">
-                    <img
-                    src="./images/kuvituskuvat/koira/koiran-spa-kuvituskuva.jpg" 
-                    class="img-palvelukortti-spa"
-                    >
-                    
+                    <img src="./images/kuvituskuvat/koira/koira-nukkumassa.jpg" alt="" class="img-palvelukortti-spa">
                     <div>
                         <p>
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
@@ -218,27 +225,21 @@
                 </div>
 
                 <a class="painike" href="ajanvaraus.html">
-                    Varaa aika trimmauspalveluun
-                    <span aria-hidden="true">→</span>
+                    Varaa aika koiranhoitopalveluihin
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
                 </a>
             </div>
-
         </article>
 
-                <article class="palvelukortti-spa">
-            <header class="palvelukortti-otsikko-spa">
-                <h3> Trimmaus </h3>
-                <p>Hinta alkaen 45€</p>
-            </header>
+        <article class="palvelukortti-spa">
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Lomahoito (useamman päivän täysihoito)</h3>
+                <p>Hinta alkaen 45€/vrk (yli 4 vrk)</p>
+            </div>
 
             <div class="palvelukortti-sisältö-spa">
-                
                 <div class="palvelukortti-kuvaus">
-                    <img
-                    src="./images/kuvituskuvat/koira/koiran-spa-kuvituskuva.jpg" 
-                    class="img-palvelukortti-spa"
-                    >
-                    
+                    <img src="./images/kuvituskuvat/koira/Koirat-leikkimässä.jpg" alt="" class="img-palvelukortti-spa">
                     <div>
                         <p>
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
@@ -251,14 +252,158 @@
                 </div>
 
                 <a class="painike" href="ajanvaraus.html">
-                    Varaa aika trimmauspalveluun
-                    <span aria-hidden="true">→</span>
+                    Varaa aika koiranhoitopalveluihin
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
+                </a>
+            </div>
+        </article>
+
+        <!-- 3. Palveluryhmä -->
+        <article id="koiran ulkoilutuspalvelut" class="spa-osio">
+            <h2 class="h2-heading-palvelut">Koiran ulkoilutuspalvelut</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                Excepteur sint occaecat cupidatat non proident, 
+                sunt in culpa qui officia deserunt mollit anim id est laborum.</p> 
+        </article>
+
+        <article class="palvelukortti-spa">
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Kevyt virkistyslenkki (30 min)</h3>
+                <p>Hinta alkaen 22€</p>
+            </div>
+
+            <div class="palvelukortti-sisältö-spa">
+                <div class="palvelukortti-kuvaus">
+                    <img src="./images/kuvituskuvat/koira/Koira-ulkoilemassa.jpg" alt="" class="img-palvelukortti-spa">
+                    <div>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+                            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                            Excepteur sint occaecat cupidatat non proident, 
+                            sunt in culpa qui officia deserunt mollit anim id est laborum.
+                        </p>
+                    </div>
+                </div>
+
+                <a class="painike" href="ajanvaraus.html">
+                    Varaa aika koiran ulkoilutuspalveluun
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
+                </a>
+            </div>
+        </article>
+
+        <article class="palvelukortti-spa">
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Reipas peruslenkki (60 min)</h3>
+                <p>Hinta alkaen 34€</p>
+            </div>
+
+            <div class="palvelukortti-sisältö-spa">
+                <div class="palvelukortti-kuvaus">
+                    <img src="./images/kuvituskuvat/koira/Koirat-ulkoilemassa-talvella.jpg" alt="" class="img-palvelukortti-spa">
+                    <div>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+                            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                            Excepteur sint occaecat cupidatat non proident, 
+                            sunt in culpa qui officia deserunt mollit anim id est laborum.
+                        </p>
+                    </div>
+                </div>
+
+                <a class="painike" href="ajanvaraus.html">
+                    Varaa aika koiran ulkoilutuspalveluun
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
+                </a>
+            </div>
+        </article>
+
+        <article class="palvelukortti-spa">
+            <div class="palvelukortti-otsikko-spa">
+                <h3>Metsäseikkailu ja aktivointi (90 min)</h3>
+                <p>Hinta alkaen 48€</p>
+            </div>
+
+            <div class="palvelukortti-sisältö-spa">
+                <div class="palvelukortti-kuvaus">
+                    <img src="./images/kuvituskuvat/koira/Koirat-metsässä.jpg" alt="" class="img-palvelukortti-spa">
+                    <div>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+                            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                            Excepteur sint occaecat cupidatat non proident, 
+                            sunt in culpa qui officia deserunt mollit anim id est laborum.
+                        </p>
+                    </div>
+                </div>
+
+                <a class="painike" href="ajanvaraus.html">
+                    Varaa aika koiran ulkoilutuspalveluun
+                    <span aria-hidden="true"><i class="fa-solid fa-circle-chevron-right"></i></a></span>
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footerlogo">
+            <a href="index.html">
+                <img src="images/logot/logo.png" alt="Tassupartion logo">
+            </a>
+            <p class="p-footerlogo">Imatralla sijaitseva lemmikkihoitola, joka tarjoaa hoito- ja trimmauspalveluita</p>
+        </div>
+
+        <div class="footer-yhteystiedot">
+            <h2>Yhteystiedot</h2>
+
+            <div class="yhteystieto">
+                <a href="https://maps.app.goo.gl/jqNKXFxz37NN26M76"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="osoite-linkki">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>
+                        Koirahoitola Tassupartio<br>
+                        Koirakuja 1<br>
+                        55100 Imatra
+                    </p>
                 </a>
             </div>
 
-        </article>
+            <div class="yhteystieto">
+                <i class="fa-solid fa-phone"></i>
+                <p>040 123 4567</p>
+            </div>
 
-        </main>
-    </body>
+            <div class="yhteystieto">
+                <i class="fa-solid fa-envelope"></i>
+                <p>info@tassupartio.fi</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const nav = document.querySelector("#paavalikko");
+
+        menuToggle.addEventListener("click", function() {
+            const isOpen = nav.classList.toggle("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Sulje valikko" : "Avaa valikko"
+            );
+
+            menuToggle.querySelector("i").className = isOpen
+                ? "fa-solid fa-xmark"
+                : "fa-solid fa-bars";
+        });
+    </script>
+</body>
 </html>
-
