@@ -52,7 +52,7 @@ body {
     font-family: 'Scoutie Sans', sans-serif;
     font-size: clamp(32px, 4vw, 44px);
     font-style: normal;
-    font-weight: 750;
+    font-weight: bold;
     line-height: 1.15;
     margin-top: 0;
     margin-bottom: 20px;
@@ -77,7 +77,7 @@ body {
 /* Palveluryhmien otsikointi ja esittelyteksti */
 .h2-heading-palvelut {
     font-size: clamp(26px, 3vw, 32px);
-    font-weight: 750;
+    font-weight: bold;
     margin-top: 0;
     margin-bottom: 16px;
 }
@@ -124,7 +124,7 @@ body {
     flex: 1 1 auto;
     margin: 0;
     font-size: clamp(22px, 2.5vw, 28px);
-    font-weight: 750;
+    font-weight: bold;
     line-height: 1.2;
 }
 
@@ -132,7 +132,7 @@ body {
     flex: 0 0 auto;
     margin: 0;
     font-size: 22px;
-    font-weight: 700;
+    font-weight: bold;
     text-align: right;
     white-space: nowrap;
 }
@@ -185,7 +185,7 @@ body {
     background-color: #566F65;
     color: #F4F1EF;
     font-size: 22px;
-    font-weight: 700;
+    font-weight: bold;
     text-decoration: none;
     transition: background-color 0.2s ease, transform 0.15s ease;
     box-sizing: border-box;
