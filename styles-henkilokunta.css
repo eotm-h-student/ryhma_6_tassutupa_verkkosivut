@@ -278,7 +278,7 @@ a:hover {
     .henkiloesittely-text {
         flex: 2;
         min-width: 0;
-        margin-top: 100px;
+        margin-top: 0;
     }
 
     .section-henkiloesittely::before {
@@ -355,6 +355,8 @@ a:hover {
         width: 85%;
         max-width: 320px;
         min-width: 0;
+        margin: 0 auto;
+        left: 0%;
     }
 
     .button-ajanvaraus {
