@@ -239,3 +239,139 @@ a:hover {
 /*------Ajanvaraussivun omat tyylittelyt päättyy------*/
 
 
+/*--------------------RESPONSIIVISUUS----------------------*/
+
+@media (max-width: 1000px) {
+
+    /* Henkilökunnan yleisesittely */
+    .section-henkilokunta {
+        font-size: 20px;
+        gap: 20px;
+        margin-bottom: 60px;
+    }
+
+    .henkilokunta-text {
+        flex: 1;
+        padding-right: 0;
+    }
+
+    .henkilokunta-image {
+        flex: 1;
+    }
+
+    .henkiloesittely-image {
+        flex: 1;
+    }
+
+    .section-henkilokunta > div:last-child {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .img-henkilokunta {
+        max-width: 100%;
+        border-radius: 35px;
+        height: auto;
+        margin: 20x;
+    }
+
+    /* Työntekijöiden esittelyt */
+    .section-henkiloesittely {
+        font-size: 18px;
+        padding-bottom: 60px;
+    }
+
+    .henkiloesittely-image {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .henkiloesittely-text {
+        flex: 2;
+        min-width: 0;
+        margin-top: 100px;
+    }
+
+    .section-henkiloesittely::before {
+        content: none;
+        }
+
+    .henkiloesittely-text h2 {
+        width: auto;
+        max-width: calc(100% - 20px);
+        font-size: 26px;
+        border-radius: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .nimilaatikko {
+        all: unset;
+    }
+
+    .esittelyteksti {
+        width: auto;
+        max-width: calc(100% - 20px);
+        margin-left: 20px;
+        margin-right: 20px;
+        overflow-wrap: anywhere;
+        border-radius: 20px;
+    }
+
+}
+
+/*--------------------MOBIILINÄKYMÄ--------------------*/
+
+@media (max-width: 768px) {
+
+    /* Henkilökunnan yleisesittely */
+    .section-henkilokunta {
+        flex-direction: column;
+    }
+
+    .henkilokunta-text {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .henkilokunta-image {
+        width: 100%;
+    }
+
+    .img-henkilokunta {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* Työntekijöiden esittelyt */
+    .section-henkiloesittely {
+        flex-direction: column;
+    }
+
+    .henkiloesittely-text {
+        order: 1;
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .henkiloesittely-image {
+        order: 2;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .img-henkiloesittely {
+        width: 85%;
+        max-width: 320px;
+        min-width: 0;
+    }
+
+    .button-ajanvaraus {
+        display: flex;
+        flex: 1;
+        justify-content: center;
+    }
+
+}
