@@ -209,17 +209,21 @@ body {
 }
 
 .button-ajanvaraus a {
-    color: white;
+    color: #EDE9E6;
+}
+
+a {
+    color: #EDE9E6;
 }
 
 a:link {
-    color: white;
+    color: #EDE9E6;
     background-color: transparent;
     text-decoration: none;
 }
 
 a:hover {
-    color: white;
+    color: #EDE9E6;
     background-color: transparent;
     text-decoration: none;
 }
