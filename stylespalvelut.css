@@ -50,6 +50,7 @@ a {
 
 .hero-palvelut-teksti {
     min-width: 0;
+    font-size: 24px;
 }
 
 .h1-heading-palvelut {
@@ -73,7 +74,7 @@ a {
     height: 360px;
     object-fit: cover;
     object-position: center 35%;
-    border-radius: 138px 76px 30px 0px;
+    border-radius: 75px 75px 75px 0px;
     border: 1px solid black;
     box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.473);
 }
@@ -97,6 +98,7 @@ a {
 
 .spa-osio p {
     margin-top: 0;
+    font-size: 24px;
 }
 
 /* Palvelukortti */
@@ -119,7 +121,7 @@ a {
     gap: 16px;
     width: 100%;
     padding: 20px 28px;
-    background: #c9996b;
+    background: #DCBD9F;
     color: #3d342f;
     box-sizing: border-box;
 }
@@ -231,7 +233,7 @@ a {
 
     .img-palvelut {
         height: 300px;
-        border-radius: 96px 56px 24px 0px;
+        border-radius: 75px 75px 75px 0px;
     }
 
     .spa-osio {
@@ -265,7 +267,7 @@ a {
         width: 100%;
         height: 210px;
         object-position: center 25%;
-        border-radius: 24px 24px 24px 0;
+        border-radius: 24px 24px 24px 24px;
     }
 
     .palvelukortti-kuvaus p {
