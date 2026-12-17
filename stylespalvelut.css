@@ -27,10 +27,12 @@ a {
 /* Pääsisältö: rajoittaa leveyden ja keskittää */
 .main-palvelut {
     margin: 0 auto;
-    width: 90%;
+    width: 100%;
     max-width: 1200px;
-    padding: 20px 0 80px;
+    padding-left: 20px;
+    padding-right: 20px;
 }
+
 /* Hero-osio */
 .hero-palvelut {
     display: grid;
@@ -41,6 +43,7 @@ a {
     margin-bottom: 48px;
     line-height: 1.6;
     align-items: center;
+    padding: 20px 0 80px;
 }
 .hero-palvelut-teksti {
     min-width: 0;
