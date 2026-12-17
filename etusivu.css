@@ -1,17 +1,17 @@
 @font-face {
-  font-family: 'Scoutie Sans', sans-serif;
+  font-family: 'Scoutie Sans';
   font-style: normal;
   font-display: swap;
   font-weight: 200 800;
-  src: url(../fonts/Scoutie_Sans/ScoutieSans-VariableFont_wght.ttf) format('truetype');
+  src: url(fonts/Scoutie_Sans/ScoutieSans-VariableFont_wght.ttf) format('truetype');
 }
 
 @font-face {
-  font-family: 'Scoutie Sans', sans-serif;
+  font-family: 'Scoutie Sans';
   font-style: italic;
   font-display: swap;
   font-weight: 200 800;
-  src: url(../fonts/Scoutie_Sans/ScoutieSans-Italic-VariableFont_wght.ttf) format('truetype');
+  src: url(fonts/Scoutie_Sans/ScoutieSans-Italic-VariableFont_wght.ttf) format('truetype');
 }
 
 /* --------------------HEADER ALKAA-------------------- */
