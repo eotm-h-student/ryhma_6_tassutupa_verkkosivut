@@ -4,7 +4,7 @@
   font-display: swap;
   font-weight: 200 800;
   src: url(fonts/Scoutie_Sans/ScoutieSans-VariableFont_wght.ttf) format('truetype');
-}
+    }
 
 @font-face {
   font-family: 'Scoutie Sans';
@@ -12,7 +12,7 @@
   font-display: swap;
   font-weight: 200 800;
   src: url(fonts/Scoutie_Sans/ScoutieSans-Italic-VariableFont_wght.ttf) format('truetype');
-}
+    }
 
 
 /*-----Koko sivusto-----*/
@@ -20,11 +20,11 @@ body {
     font-family: 'Scoutie Sans', sans-serif;
     color: #5C4F4A;
     background-color: #EDE9E6;
-}
+    }
 
 a {
     color: #4f685F;
-}
+    }
 
 /* --------------------HEADER ALKAA-------------------- */
 header {
@@ -37,21 +37,21 @@ header {
     grid-template-rows: 1fr 1fr;
     align-items: center;
     margin-bottom: 80px;
+    }
 
-}
 /* LOGO */
 .logo {
     grid-column: 1;
     grid-row: 1 / 3;
     justify-self: start;
-}
+    }
 
 .logo img {
     width: 200px;
     height: auto;
     background-color: transparent;
     border-radius: 0;
-}
+    }
 
 /*NAVIGOINTIPAINIKKEET*/
 nav {
@@ -62,7 +62,7 @@ nav {
     gap: 40px;
     align-items: center;
     justify-self: end;
-}
+    }
 
 nav ul {
     display: flex;
@@ -70,18 +70,18 @@ nav ul {
     list-style: none;
     margin: 0;
     padding: 0;
-
-}
+    }
 
 nav ul li {
     display: inline;
     margin-left: 20px
-}
+    }
+
 nav ul li a {
     color: #EDE9E6;
     text-decoration: none;
     font-size: 30px;
-}
+    }
 
 /*SOMELOGOJEN SIJAINNIT*/
 .somelogot {
@@ -93,18 +93,18 @@ nav ul li a {
     gap: 30px;
     justify-self: end;
     align-self: start;
-}
+    }
     
     
 .somelogot a {
     color: #EDE9E6;
     text-decoration: none;
-}
+    }
 
 .somelogot i {
     font-size: 45px;
     color: #EDE9E6;
-}
+    }
 
 .menu-toggle {
     display: none;
@@ -113,7 +113,7 @@ nav ul li a {
     color: #EDE9E6;
     font-size: 32px;
     cursor: pointer;
-}
+    }
 
 /* ----------------------------HEADER PÄÄTTYY-------------------------- */
 
@@ -129,42 +129,43 @@ footer {
     justify-content: center;
     align-items: center;
     gap: 150px;
-}
+    }
 
 .footerlogo {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 15px;
-}
+    }
 
 .footerlogo img {
     width: 260px;
     height: auto;
     background-color: transparent;
     border-radius: 0;
-}   
+    }   
+
 .p-footerlogo{
     max-width: 350px;
     font-size: 18px;
     text-align: left;
     margin: 0;
     color: #EDE9E6;
-}
+    }
 
 /* Yhteystiedot-otsikko */
 .footer-yhteystiedot h2 {
     font-size: 28px;
     font-weight: 400;
     margin: 0 0 10px 0;
-}
+    }
 
 /* Kuvake ja teksti vierekkäin */
 .yhteystieto {
     display: flex;
     align-items: center;
     gap: 15px;
-}
+    }
 
 /* Kuvakkeiden koko */
 .yhteystieto i {
@@ -173,7 +174,7 @@ footer {
     width: 24px;
     text-align: center;
     flex-shrink: 0;
-}
+    }
 
 /* Yhteystietojen tekstit */
 .yhteystieto p {
@@ -183,22 +184,23 @@ footer {
     color: #EDE9E6;
     padding: 16px;
     text-align: left;
-}
+    }
+
 .osoite-linkki {
     display: flex;
     align-items: center;
     gap: 15px;
     color: #EDE9E6;
     text-decoration: none;
-}
+    }
 
 .osoite-linkki:hover {
     color: #A9C0B5;
-}
+    }
 
 .osoite-linkki p {
     color: inherit;
-}
+    }
 
 
 /* ----------------------------FOOTER PÄÄTTYY----------------------------------------*/
@@ -213,53 +215,48 @@ main {
     padding-left: 20px;
     padding-right: 20px;
     box-sizing: border-box;
-}
+    }
 
 .etusivu {
     text-align: center;
-}
+    }
 
 .hero img.etusivu-kuva {
     max-width: 100%;
     border-radius: 75px 75px 75px 0px;
     border: 1px solid black;
     box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.473);
-    
-}
+    }
 
 
 .hero .container {
     max-width: 1200px;
-}
+    }
 
 .hero .row {
     display: flex;
     gap: 0;
-}
+    }
 
 .hero .row > .col-12:first-child {
     flex: 1;
     padding-right: 40px;
-}
+    }
 
 .hero .row > .col:last-child {
     flex: 1;
-}
+    }
 
 .h1-nimi {
-    
-    
     font-style: normal;
     padding-bottom: 24px;
     font-size: 40px;
     font-weight: bold;
     line-height: 40px;
     text-align: left;
+    }
 
-}
 .h2-etusivu {
-    
-    
     font-style: normal;
     padding-bottom: 24px;
     font-size: 32px;
@@ -267,6 +264,7 @@ main {
     text-align: left;
 
 }
+
 .p-esittely{
     font-style: normal;
     font-size: 24px;
@@ -285,7 +283,6 @@ main {
     padding: 15px 50px;
     margin-top: 40px;
     border-radius: 15px;
-    border: 1px solid;
     font-size: 24px;
     text-decoration: none;
     transition: background-color 0.2s ease, transform 0.2s ease;
@@ -762,15 +759,6 @@ figcaption {
     nav ul li a {
         font-size: 22px;
     }
-
-
-    footer {
-        height: auto;
-        grid-template-columns: 1fr;
-        gap: 40px;
-        padding: 40px 20px;
-        justify-items: center;
-    }
 }
 
 /*Henkilökuntasivun skaalautuminen pienemmällä tabletilla*/
@@ -778,7 +766,6 @@ figcaption {
 
     /* Henkilökunnan yleisesittely */
     .section-henkilokunta {
-        font-size: 20px;
         gap: 20px;
         margin-bottom: 60px;
     }
@@ -810,7 +797,6 @@ figcaption {
 
     /* Työntekijöiden esittelyt */
     .section-henkiloesittely {
-        font-size: 18px;
         padding-bottom: 60px;
     }
 
@@ -886,13 +872,13 @@ figcaption {
 @media (max-width: 768px) {
 
     header {
-    height: auto;
-    padding: 20px;
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-    gap: 20px;
-    justify-items: center;
-    }
+        height: auto;
+        padding: 20px;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 20px;
+        justify-items: center;
+        }
 
     .menu-toggle {
         display: block;
@@ -951,16 +937,16 @@ figcaption {
         height: auto;
     }
 
-    .etusivu-button {
-    width: 100%;
-    }
+    .button {
+        width: 100%;
+        }
 
-    .etusivu-button a {
+    .button a {
         display: block;
         width: 100%;
         box-sizing: border-box;
         text-align: center;
-    }
+        }
 
     /* FOOTER */
 
@@ -1012,6 +998,7 @@ figcaption {
     .img-henkilokunta {
         width: 100%;
         max-width: 100%;
+        margin: 0px;
         height: auto;
     }
 
@@ -1021,10 +1008,22 @@ figcaption {
         flex-direction: column;
     }
 
+    .henkiloesittely-text h2 {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0px;
+    }
+
     .henkiloesittely-text {
         order: 1;
         width: 100%;
         margin-top: 0;
+    }
+
+    .esittelyteksti {
+        width: 100%;
+        max-width: 100%;
+        margin: 0px;
     }
 
     .henkiloesittely-image {
@@ -1037,15 +1036,15 @@ figcaption {
         width: 85%;
         max-width: 320px;
         min-width: 0;
+        display: block;
         margin: 0 auto;
         left: 0%;
     }
 
-    .button-ajanvaraus {
-        display: flex;
-        flex: 1;
-        justify-content: center;
+    .nimilaatikko {
+        all: unset;
     }
+}
 
     @media (max-width: 640px) {
     .palvelukortti-otsikko-spa {
@@ -1106,30 +1105,16 @@ figcaption {
     /* HERO */
 
     .h1-nimi {
-        font-size: 32px;
         line-height: 38px;
     }
 
-    .h2-etusivu {
-        font-size: 28px;
-    }
-
-    .p-esittely {
-        font-size: 20px;
-        line-height: 30px;
-    }
-
-    .etusivu-button a {
+    .button a {
         font-size: 22px;
         padding: 12px 40px;
         margin-top: 30px;
     }
 
     /* ASIAKASPALAUTTEET */
-
-    .h1-palautteet {
-        font-size: 34px;
-    }
 
     .kortit-container {
         gap: 25px;
@@ -1151,21 +1136,6 @@ figcaption {
     .somelogot i {
         font-size: 30px;
     }
-
-    .h1-nimi {
-        font-size: 28px;
-        line-height: 34px;
-    }
-
-    .h2-etusivu {
-        font-size: 24px;
-        line-height: 30px;
-    }    
- 
-    .p-esittely {
-        font-size: 18px;
-        line-height: 28px;
-    }
  
     .etusivu-button a {
     
@@ -1180,8 +1150,6 @@ figcaption {
     /* ASIAKASPALAUTTEET */
  
     .h1-palautteet {
-        font-size: 28px;
-        line-height: 36px;
         margin-bottom: 30px;
     }
  
@@ -1233,7 +1201,4 @@ figcaption {
         font-size: 20px;
         width: 20px;
     }
-}
-
-
 }
