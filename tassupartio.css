@@ -81,6 +81,8 @@ nav ul li a {
     color: #EDE9E6;
     text-decoration: none;
     font-size: 30px;
+    text-align: center;
+    display: block;
     }
 
 /*SOMELOGOJEN SIJAINNIT*/
@@ -759,6 +761,14 @@ figcaption {
 
     nav ul li a {
         font-size: 22px;
+    }
+
+    footer {
+        height: auto;
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 20px;
+        justify-items: center;
     }
 }
 
