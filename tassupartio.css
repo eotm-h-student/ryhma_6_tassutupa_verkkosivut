@@ -622,8 +622,7 @@ figcaption {
 .spa-osio {
     width: 100%;
     margin-inline: auto;
-    margin-top: 64px;
-    border-top: 1px solid rgba(61, 51, 47, 0.15);
+    margin-top: 32px;
     padding-top: 32px;
     line-height: 1.65;
 }
