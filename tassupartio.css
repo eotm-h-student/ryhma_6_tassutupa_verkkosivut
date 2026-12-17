@@ -365,7 +365,7 @@ blockquote figure img {
     flex-grow: 1;
 }
 
-figcaption {
+.palauteteksti {
     font-size: 20px;
     line-height: 1.5;
     text-align: left;
@@ -1181,7 +1181,7 @@ figcaption {
         max-width: 300px;
     }
  
-    figcaption {
+    .palauteteksti {
         font-size: 18px;
     }
  
