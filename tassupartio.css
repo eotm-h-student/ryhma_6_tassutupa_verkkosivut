@@ -860,18 +860,18 @@ blockquote figure img {
     }
 
     .hero-palvelut {
-        grid-template-columns: 1fr;
-        gap: 28px;
-        margin-bottom: 40px;
+        grid-template-columns: 1fr; /* Muuttaa 2 palstaa yhdeksi: kuva tippuu tekstin ja CTA:n alle */
+        gap: 24px;
     }
 
     .hero-img-wrapper {
-        order: -1;
+        order: 2;
     }
 
     .img-palvelut {
-        height: 300px;
-        border-radius: 75px 75px 75px 0px;
+        height: auto;
+        aspect-ratio: 4 / 3; /* vaikuttaa kuvan mittasuhteisiin poista jos näyttää poikkeavalta */
+        border-radius: 75px 75px 75px 0px; 
     }
 
     .spa-osio {
