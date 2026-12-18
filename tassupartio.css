@@ -585,7 +585,6 @@ blockquote figure img {
 
 .h1-heading-palvelut {
     font-family: 'Scoutie Sans', sans-serif;
-    font-size: clamp(32px, 4vw, 44px);
     font-style: normal;
     font-weight: bold;
     line-height: 1.15;
@@ -660,7 +659,7 @@ blockquote figure img {
 .palvelukortti-otsikko-spa h3 {
     flex: 1 1 auto;
     margin: 0;
-    font-size: clamp(24px, 2.5vw, 28px);
+    font-size: 28px;
     font-weight: bold;
     line-height: 1.2;
 }
